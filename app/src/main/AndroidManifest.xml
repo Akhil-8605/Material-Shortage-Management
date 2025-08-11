@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.INTERNET"/>
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -10,6 +12,49 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.MaterialShortageManagement" />
+        android:theme="@style/Theme.MaterialShortageManagement"
+        tools:targetApi="31">
 
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MaterialShortageManagement">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MainMenu"
+            android:exported="false"
+            android:label="Main Menu"
+            android:theme="@style/Theme.MaterialShortageManagement" />
+
+        <activity
+            android:name=".MaterialRequest"
+            android:exported="false"
+            android:label="Material Request"
+            android:theme="@style/Theme.MaterialShortageManagement" />
+
+        <activity
+            android:name=".RequestListActivity"
+            android:exported="false"
+            android:label="Request List"
+            android:theme="@style/Theme.MaterialShortageManagement" />
+
+        <activity
+            android:name=".ResolveAlertActivity"
+            android:exported="false"
+            android:label="Resolve Alert"
+            android:theme="@style/Theme.MaterialShortageManagement"/>
+
+        <activity
+            android:name=".AcknowledgedRequestsActivity"
+            android:exported="false"
+            android:label="Acknowledged Requests List"
+            android:theme="@style/Theme.MaterialShortageManagement" />
+
+
+    </application>
 </manifest>
